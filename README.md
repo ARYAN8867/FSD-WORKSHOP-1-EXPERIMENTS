@@ -8,7 +8,7 @@
 - **Name:** Aryan Gupta
 - **Roll No.:** 2500320310031
 - **Class:** ECE-B
-- **Roll NO.** 2025B03110117
+- **ADMISSION NO.** 2025B03110117
 - **Branch:** Electronics and Communication Engineering (ECE)
 - **GitHub:** [ARYAN8867](https://github.com/ARYAN8867)
 
